@@ -21,7 +21,10 @@ $  /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/ins
 ~~~
 $ brew info mongodb
 ~~~
-* 그럼 가장 상단위에 등록됨 MongoDB의 가장 높은 버전이 보입니다. : **mongodb: stable [version] (bottled)**
+* 그럼 가장 상단위에 등록됨 MongoDB의 가장 높은 버전이 보입니다. : 
+~~~
+**mongodb: stable [version] (bottled)**
+~~~
 
 MongoDB 설치를 위해 다음 명령어를 입력합니다. : 
 ~~~
