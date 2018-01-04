@@ -1,0 +1,1 @@
+[mongodb와 mysql의 CRUD 성능 비교 + Single Node / Multi Node](https://www.slideshare.net/WooYeongChoe1/slidshare-mongodbmysqlcrud)
